@@ -1,0 +1,14 @@
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\bin\Debug\net9.0\Exercicio136.exe
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\bin\Debug\net9.0\Exercicio136.deps.json
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\bin\Debug\net9.0\Exercicio136.runtimeconfig.json
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\bin\Debug\net9.0\Exercicio136.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\bin\Debug\net9.0\Exercicio136.pdb
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\Exercicio136.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\Exercicio136.AssemblyInfoInputs.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\Exercicio136.AssemblyInfo.cs
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\Exercicio136.csproj.CoreCompileInputs.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\Exercicio136.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\refint\Exercicio136.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\Exercicio136.pdb
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\Exercicio136.genruntimeconfig.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção 10\ExercicioProposto136\Exercicio136\Exercicio136\obj\Debug\net9.0\ref\Exercicio136.dll
